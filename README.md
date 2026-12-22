@@ -252,3 +252,7 @@ python -m pytest tests               # needs pytest
 
 M. K. Jah, "The Epistemic Abductive Filter: Closed-Form Possibilistic Estimation, Its Optimality, and
 Its Kalman Form," Preprints 202610.2608, 2026.
+
+## License
+
+MIT, see `LICENSE`.
